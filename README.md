@@ -64,10 +64,10 @@ Only orders with `status = 'completed'` count as revenue. Cancelled orders are e
 - **5 customers** (ids 46-50) have never placed an order.
 - January to March 2025 revenue: 100,920, then 116,253, then 119,387.
 
-![Five tables and their relationship](image.png)
-![Category Revenue share](image-1.png)
-![Monthly Revenue](image-2.png)
-![Month over Month Revenue Growth](image-3.png)
+![Five tables and their relationship](docs/data_model.png)
+![Category Revenue share](docs/result_category_share.png)
+![Monthly Revenue](docs/result_monthly_revenue.png)
+![Month over Month Revenue Growth](docs/result_month_over_month_growth.png)
 
 ## 5. Repository contents
 
@@ -77,7 +77,9 @@ sql/
   02_analysis_queries.sql        # the six analyses above
 docs/
   data_model.png
-  result_*.png
+  result_category_share.png
+  result_month_over_month_growth.png
+  result_monthly_revenue.png
 ```
 
 ## 6. How to run it
